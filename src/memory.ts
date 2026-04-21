@@ -59,6 +59,8 @@ export function registerMemoryTool(pi: ExtensionAPI) {
     label: "Memory",
     description:
       "Read or write persistent memory files. Three files: preferences (tech stack, coding style), learnings (discoveries, append-only), context (current projects, goals). Use 'read' to check what's stored, 'append' to add to a file, 'replace' to rewrite a file.",
+    promptSnippet:
+      "Read or write persistent memory files (preferences, learnings, context). Use 'read' to check what's stored, 'append' to add to a file, 'replace' to rewrite a file.",
     parameters: Type.Object({
       action: StringEnum(["read", "append", "replace"] as const, {
         description: "read: get file contents. append: add to file. replace: overwrite file.",

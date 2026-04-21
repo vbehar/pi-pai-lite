@@ -34,6 +34,11 @@ export function registerThinkTool(pi: ExtensionAPI) {
     label: "Think",
     description:
       "Structured thinking for complex problems. Modes: council (multi-perspective debate), red_team (failure analysis), first_principles (assumption challenging), be_creative (lateral thinking). Omit mode for auto-selection. Use for architectural decisions, risk assessment, assumption questioning, or when stuck. Don't use for simple tasks.",
+    promptSnippet:
+      "Structured thinking for complex problems. Modes: council (multi-perspective debate), red_team (failure analysis), first_principles (assumption challenging), be_creative (lateral thinking). Omit mode for auto-selection. Use for architectural decisions, risk assessment, assumption questioning, or when stuck. Don't use for simple tasks.",
+    promptGuidelines: [
+      "When the think tool returns a scaffold, treat it as structured instructions: fill in every section with substantive analysis — do not skip, summarize, or bypass the template.",
+    ],
     parameters: Type.Object({
       problem: Type.String({ description: "What needs thinking about." }),
       mode: Type.Optional(
